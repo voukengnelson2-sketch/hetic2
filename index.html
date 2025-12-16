@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+   <!-- ===== Ajoute le lien vers le fichier style.css ===== -->
+    <link rel="stylesheet" href="style.css">
+  </head>
+<body>
+
+    <!-- ===== HEADER / NAVIGATION ===== -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <!-- TODO MARDI HTML : Changez le nom (remplacez par VOTRE NOM) -->
+                    [Nelson Voukeng]
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#about">À propos</a></li>
+                    <li><a href="#skills">Compétences</a></li>
+                    <li><a href="#projects">Projets</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero">
+        <div class="container">
+            <h1>
+                <!-- TODO MARDI HTML : Changez ce titre (ex: "Je suis développeur web") -->
+                [Developpeur junior]
+            </h1>
+            <p>
+                <!-- TODO MARDI HTML : Changez cette description (parlez de VOUS) -->
+                Je suis [Dev Web] passionné par [Code]
+            </p>
+            <a href="#projects" class="cta-button">Découvrir mes projets</a>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">À propos de moi</h2>
+            
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://via.placeholder.com/400x400" alt="Photo de profil">
+                </div>
+
+                <div class="about-text">
+                    <h2>
+                        <!-- TODO MARDI HTML : Changez ce titre (ex: "Qui suis-je ?") -->
+                        Qui suis-je ?
+                    </h2>
+                    <p>
+                        <!-- TODO MARDI HTML : Écrivez un paragraphe sur vous -->
+                        Je suis un DEV WEB junior avec 1ans d'expérience. J'aime le code.
+                    </p>
+                    <p>
+                        <!-- TODO MARDI HTML : Écrivez un deuxième paragraphe sur vous -->
+                        Mon objectif est de devenir un grand DEV WEB. Je travaille avec html css.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS SECTION ===== -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <h2 class="section-title">Mes Compétences</h2>
+            
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">🌐</div>
+                    <h3>[Compétence 1]</h3>
+                    <p>[Description de votre compétence 1]</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">⚙️</div>
+                    <h3>[Compétence 2]</h3>
+                    <p>[Description de votre compétence 2]</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">🎨</div>
+                    <h3>[Compétence 3]</h3>
+                    <p>[Description de votre compétence 3]</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS SECTION ===== -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <h2 class="section-title">Mes Projets</h2>
+            
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">[Projet 1]</div>
+                    <div class="project-content">
+                        <h3>[Nom du Projet 1]</h3>
+                        <p>[Description courte du projet 1]</p>
+                        <a href="#" class="project-link">Voir le projet →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">[Projet 2]</div>
+                    <div class="project-content">
+                        <h3>[Nom du Projet 2]</h3>
+                        <p>[Description courte du projet 2]</p>
+                        <a href="#" class="project-link">Voir le projet →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION / FORM ===== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Me Contacter</h2>
+            
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Votre nom</label>
+                    <input type="text" id="name" name="name">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Votre email</label>
+                    <input type="email" id="email" name="email">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Votre message</label>
+                    <textarea id="message" name="message"></textarea>
+                </div>
+
+                <button type="submit" class="submit-button">Envoyer</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>À propos</h3>
+                    <p>[Une courte phrase sur vous et votre domaine]</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Liens rapides</h3>
+                    <p><a href="#about" style="color: #0071e3; text-decoration: none;">À propos</a></p>
+                    <p><a href="#projects" style="color: #0071e3; text-decoration: none;">Projets</a></p>
+                    <p><a href="#contact" style="color: #0071e3; text-decoration: none;">Contact</a></p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Suivez-moi</h3>
+                    <div class="social-links">
+                        <a href="#">🐙</a>
+                        <a href="#">💼</a>
+                        <a href="#">🐦</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                © 2025 [Votre Nom]. Tous droits réservés.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
